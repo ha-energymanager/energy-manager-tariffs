@@ -1,8 +1,8 @@
 {
   "format": "energy_manager_custom_tariff",
   "version": 1,
-  "name": "Covau - Solar Sharer TOU - NSW - Ausgrid - 2026-09-01",
-  "provider": "Covau",
+  "name": "CovaU - Solar Sharer TOU - NSW - Ausgrid - 2026-09-01",
+  "provider": "CovaU",
   "plan": "Solar Sharer TOU",
   "state": "NSW",
   "dnsp": "Ausgrid",
