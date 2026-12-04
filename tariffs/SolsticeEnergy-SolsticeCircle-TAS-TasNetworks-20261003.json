@@ -6,7 +6,7 @@
   "plan": "Solstice Circle",
   "state": "TAS",
   "dnsp": "TasNetworks",
-  "effective_from": "202x-10-03",
+  "effective_from": "2026-10-03",
   "source_checked": "2026-10-03",
   "entities": {
     "input_number.other_peak_tariff": 0.358259,
