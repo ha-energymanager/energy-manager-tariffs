@@ -45,7 +45,7 @@ jobs:
       - name: Token from the import's GitHub App (optional)
         id: app
         if: vars.IMPORT_APP_ID != ''
-        uses: actions/create-github-app-token@v2
+        uses: actions/create-github-app-token@v3
         with:
           app-id: ${{ vars.IMPORT_APP_ID }}
           private-key: ${{ secrets.IMPORT_APP_PRIVATE_KEY }}
